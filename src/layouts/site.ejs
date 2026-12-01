@@ -1,0 +1,30 @@
+<% const server = require('../content/server.json'); %>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#10141d" />
+    <meta
+      name="description"
+      content="Sylvarion is a Minecraft Java city building and roleplay server."
+    />
+    <title><%- title %></title>
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="icon" href="/img/brand.png" />
+    <link rel="stylesheet" href="/css/style.css" />
+    <script src="/js/app.js?v=4" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to main content</a>
+    <%= require('../partials/site-header.ejs')({ route, server }) %>
+    <main id="main">
+      <%= require('../pages/' + folder + '/index.ejs')({ server }) %>
+    </main>
+    <% if (folder === 'information') { %>
+      <%= require('../pages/information/staff-dialog.html') %>
+    <% } %>
+    <%= require('../partials/site-footer.html') %>
+    <div class="sr-only" role="status" id="copy-status"></div>
+  </body>
+</html>

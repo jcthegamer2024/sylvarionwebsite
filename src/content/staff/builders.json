@@ -1,0 +1,92 @@
+[
+  {
+    "name": "KFOL88",
+    "role": "Architect",
+    "avatar": "/img/staff/kfol88.png",
+    "flag": {
+      "code": "fr",
+      "country": "France"
+    },
+    "profile": {
+      "bio": [
+        "You can call me kfol. I like playing Minecraft, watching movies, travelling...",
+        "I'm currently studying maths in France, but I do find urban planning quite interesting, hence my role as Architect.",
+        "Also note that I'm originally an Aussie ;)"
+      ]
+    }
+  },
+  {
+    "name": "panas_d",
+    "role": "Builder",
+    "avatar": "/img/staff/panas_d.png",
+    "flag": {
+      "code": "th",
+      "country": "Thailand"
+    }
+  },
+  {
+    "name": "doomcat327",
+    "role": "Builder",
+    "avatar": "/img/staff/doomcat327.png",
+    "flag": {
+      "code": "us",
+      "country": "United States"
+    }
+  },
+  {
+    "name": "xPeachy",
+    "role": "Builder",
+    "avatar": "/img/staff/xpeachy.png",
+    "flag": {
+      "code": "ca",
+      "country": "Canada"
+    }
+  },
+  {
+    "name": "RodrigoMii",
+    "role": "Builder",
+    "avatar": "/img/staff/rodrigomii.png",
+    "flag": {
+      "code": "pt",
+      "country": "Portugal"
+    },
+    "profile": {
+      "bio": [
+        "Hello, I'm RodrigoMii, from the vibrant city of Lisbon, in Portugal. Currently I'm studying Biomedical Engeneering, nonetheless, cities has always been my freetime passion. I'm more into the detailing side of city building."
+      ]
+    }
+  },
+  {
+    "name": "c1taro",
+    "role": "Builder",
+    "avatar": "/img/staff/c1taro.png",
+    "flag": {
+      "code": "gb",
+      "country": "United Kingdom"
+    }
+  },
+  {
+    "name": "Aleiyuisus",
+    "role": "Builder",
+    "avatar": "/img/staff/aleiyuisus.png",
+    "flag": {
+      "code": "gb",
+      "country": "United Kingdom"
+    },
+    "profile": {
+      "bio": [
+        "Sup! I'm Aleiyu. I like architecture especially designing modern buildings and structures.",
+        "I speak English, Cantonese and Mandarin and I'm currently learning French and Japanese!"
+      ]
+    }
+  },
+  {
+    "name": "Takuma_1919",
+    "role": "Builder",
+    "avatar": "/img/staff/takuma_1919.png",
+    "flag": {
+      "code": "hk",
+      "country": "Hong Kong"
+    }
+  }
+]

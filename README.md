@@ -1,26 +1,28 @@
 # Sylvarion Website
 
-This is the website for Sylvarion, a Minecraft Java city-building and roleplay server. It is a small static site: each section has its own HTML page, with shared styles and a little JavaScript for interactive features.
+This is the website for Sylvarion, a Minecraft Java city-building and roleplay server. It is a small static site: Webpack assembles the pages from shared templates, named content sections, and JSON data.
 
 ## Finding your way around
 
-| Location | What you'll find |
+| To change | Edit |
 | --- | --- |
-| `index.html` | Homepage, server address, and featured places to explore |
-| `start-guide/index.html` | How to get started on the server |
-| `information/index.html` | Server details and the staff roster |
-| `transport/index.html` | Transport information |
-| `donate/index.html` | Ways to support the server |
-| `css/style.css` | Site-wide visual styles, layouts, and light and dark themes |
-| `css/fonts/` | Locally hosted Inter font files |
-| `js/app.js` | Theme toggle, navigation, Copy IP feedback, and staff profiles |
-| `img/` | Screenshots, branding, icons, flags, and staff images |
-| `img/staff/` | Staff avatars and profile banners |
-| `img/social-icons.svg` | Icons shared by the footer and staff profiles |
-| `webpack*.js` | Settings for local development and production builds |
-| `dist/` | Built website files, generated from the source files above |
+| Homepage headline, hero, or featured places | `src/pages/home/` |
+| Joining instructions and city life | `src/pages/start-guide/` |
+| Server information and the layout of the staff roster | `src/pages/information/` |
+| Transport highlights and options | `src/pages/transport/` |
+| Donation page | `src/pages/donate/index.ejs` |
+| A staff member, bio, flag, banner, or social link | The team's JSON file in `src/content/staff/` |
+| Server address, Minecraft version, or Discord invite | `src/content/server.json` |
+| Navigation, footer, or shared Copy IP button | `src/partials/` |
+| Shared document layout and script version | `src/layouts/site.ejs` |
+| Page titles and output routes | `webpack.common.js` |
+| Styles, themes, and local fonts | `css/` |
+| Navigation, theme toggle, Copy IP, or staff dialog behaviour | `js/features/` |
+| Screenshots, flags, staff images, and social icons | `img/` |
 
-The main navigation links to Home, Start Guide, Information, Transport, SylvMaps, and Donate. SylvMaps opens the live external map. The header and footer appear across all five pages, while each page has its own content and active navigation link.
+Each page's `index.ejs` lists its sections in display order. Plain `.html` files contain markup you can edit directly. Files ending in `.ejs` contain HTML with template expressions that Webpack evaluates during the build. Follow nearby examples when editing a value or including a section.
+
+The main navigation links to Home, Start Guide, Information, Transport, SylvMaps, and Donate. SylvMaps opens the live external map. The shared header uses the current route to mark the active link.
 
 ## The look and feel
 
@@ -34,15 +36,20 @@ On the homepage, the “BUILD, EXPLORE,” / “CREATE.” headline leads withou
 
 ## Staff profiles
 
-Staff profiles live with the roster in `information/index.html`. Only members with an approved profile have an expandable card. A profile can include a bio, social links, and an optional banner; staff flags are shown when a country has been provided. Profile images and flags are kept with the other local assets under `img/`.
+Open `main-staff.json`, `developers.json`, or `builders.json` in `src/content/staff/` and find the member by name. The order of entries controls the roster order within each team. Each entry needs a `name`, `role`, and `avatar` path. Use the existing role labels so cards pick up the corresponding rank colours.
 
-The dialog reuses the member's roster details and rank color. Keep names readable over banners in both themes, and make sure links remain clear and usable on small screens. The shared social icon sprite is `img/social-icons.svg`.
+- Add an optional `flag` with a two-letter `code` matching an SVG under `img/flags/` and a `country` name for the tooltip and alt text.
+- Add a `profile` only when the member has opted in. Put the approved bio in `profile.bio` as an array with one string per paragraph. Omit `profile` for a roster-only card.
+- Add `profile.banner` with a path such as `/img/staff/example-banner.png` when an approved banner is available.
+- Add `profile.links` for supplied social URLs. Each link has a visible `label`, an `icon` ID from `img/social-icons.svg`, and a `url`. Follow an existing entry such as Sealing99 for the full format.
+
+The shared `staff-card.ejs` template builds each card and its optional profile. Use it for changes to the markup of every card. The dialog reuses the member's avatar, flag, role, and rank colour.
 
 ## Working on the site
 
-Edit the page you are changing, or update `css/style.css` and `js/app.js` for behavior and styling used across the site. Update the source files rather than editing `dist/` directly; the build regenerates that folder. When changing the shared header or footer, make the same update on all five pages and preserve each page's current navigation state.
+Keep the established copy and link destinations unless the change calls for an update. Use the existing screenshots and assets. Check visual changes on desktop and mobile in both themes, and check keyboard access and reduced motion for interactive changes.
 
-Keep the established copy and link destinations unless a change calls for an update. Prefer the existing screenshots and assets, and consider how a change reads at both desktop and mobile sizes in both themes. Controls should remain accessible to keyboard users, and motion should respect the visitor's reduced-motion preference.
+Edit the sources in the table above. The build regenerates `dist/` with the static pages and assets that GitHub Pages serves.
 
 ### Run it locally
 

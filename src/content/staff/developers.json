@@ -1,0 +1,111 @@
+[
+  {
+    "name": "Mineshafter61",
+    "role": "Developer",
+    "avatar": "/img/staff/mineshafter61.png",
+    "flag": {
+      "code": "sg",
+      "country": "Singapore"
+    },
+    "profile": {
+      "bio": [
+        "Hi, I'm Mineshafter61, also known as Mike! I am a developer working on various projects that (hopefully) makes life easier. I love automating things, so I hope you find some of my projects useful!",
+        "Other interests (besides Minecraft): Photography, hiking, fashion, architecture."
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "icon": "github",
+          "url": "https://github.com/Mineshafter61"
+        }
+      ]
+    }
+  },
+  {
+    "name": "skepia",
+    "role": "Developer",
+    "avatar": "/img/staff/skepia.png"
+  },
+  {
+    "name": "K1NG_DUCKY",
+    "role": "Developer",
+    "avatar": "/img/staff/k1ng_ducky.png",
+    "flag": {
+      "code": "gb-wls",
+      "country": "Wales"
+    },
+    "profile": {
+      "bio": [
+        "Hiya, I am K1NG_DUCKY. I am from Wales, and I enjoy creating and helping out in a variety of projects! My main game is Minecraft (May be somewhat obvious). I help out with Sylv by creating new assets and plugins for the server!"
+      ],
+      "banner": "/img/staff/k1ng-ducky-banner.png",
+      "links": [
+        {
+          "label": "Discord",
+          "icon": "discord",
+          "url": "https://discord.com/users/1045022710956298260"
+        },
+        {
+          "label": "Modrinth",
+          "icon": "modrinth",
+          "url": "https://modrinth.com/user/cosmic.creator"
+        },
+        {
+          "label": "YouTube",
+          "icon": "youtube",
+          "url": "https://youtube.com/@K1NG_DUCKY_MC"
+        },
+        {
+          "label": "NameMC",
+          "icon": "namemc",
+          "url": "https://namemc.com/profile/K1NG_DUCKY.1"
+        },
+        {
+          "label": "GitHub",
+          "icon": "github",
+          "url": "https://github.com/CosmicCreator639"
+        },
+        {
+          "label": "Twitch",
+          "icon": "twitch",
+          "url": "https://twitch.tv/duckman_dave"
+        }
+      ]
+    }
+  },
+  {
+    "name": "Sealing99",
+    "role": "Developer",
+    "avatar": "/img/staff/sealing99.png?v=2",
+    "flag": {
+      "code": "nl",
+      "country": "Netherlands"
+    },
+    "profile": {
+      "bio": [
+        "Sealing99 here! I am a developer working on various things on my own, play Minecraft, and love to talk to people. I am creating various projects, including Minecraft mods/plugins, java/python/C code, and much more!",
+        "Other interests are: Music Production, Mathematics/Physics, Photo/Videography",
+        "Feel free to dm my discord: @Sealing99",
+        "Nationality: Dutch"
+      ],
+      "banner": "/img/staff/sealing99-banner.png",
+      "links": [
+        {
+          "label": "GitHub",
+          "icon": "github",
+          "url": "https://github.com/Sealing99/Sealing99"
+        },
+        {
+          "label": "YouTube",
+          "icon": "youtube",
+          "url": "https://youtube.com/@sealing999"
+        },
+        {
+          "label": "Modrinth",
+          "icon": "modrinth",
+          "url": "https://modrinth.com/user/sealing99"
+        }
+      ]
+    }
+  }
+]

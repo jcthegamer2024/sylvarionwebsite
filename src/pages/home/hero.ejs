@@ -1,0 +1,31 @@
+<section class="hero">
+  <div class="shell hero-content">
+    <h1>BUILD, EXPLORE,<br /><em>CREATE.</em></h1>
+    <p class="intro">
+      Welcome to Sylvarion, a world where cities come to life. See
+      towering skylines, explore vast landscapes, and create your own
+      story in a dynamic community passionate about transport,
+      architecture, and immersive roleplay.
+    </p>
+    <div class="actions">
+      <a class="button" href="<%- server.discordUrl %>">
+        Join Our Discord Server! <span aria-hidden="true">↗</span>
+      </a>
+      <%= require('../../partials/copy-ip.ejs')({ server, classes: "button secondary copy-address" }) %>
+      <a class="button secondary" href="/start-guide/">
+        Start Guide <span aria-hidden="true">↗</span>
+      </a>
+    </div>
+    <div class="edition">
+      <img
+        class="edition-icon"
+        src="/img/minecraft-grass-block.png"
+        width="24"
+        height="24"
+        alt=""
+      />
+      <span class="edition-version">Version <%- server.version %></span>
+      <span class="edition-platform">Java Edition</span>
+    </div>
+  </div>
+</section>

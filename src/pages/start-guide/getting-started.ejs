@@ -1,0 +1,81 @@
+<section class="entry">
+  <div>
+    <h2>New Player Start Guide</h2>
+    <p>
+      Sylvarion City Server is a Minecraft Java edition server, which
+      means you need to own a copy of this version on either Windows,
+      Linux, or Mac.
+    </p>
+    <ul>
+      <li>You can join Sylvarion with the IP: <%- server.address %></li>
+      <li>
+        Our server version is <%- server.version %>, So make sure your client is <%- server.version %>
+        or above for the best experience!
+      </li>
+      <li>
+        We do not support cross-play with Bedrock Edition and have no
+        plans to do so, due to the complexity of our server system.
+      </li>
+    </ul>
+    <%= require('../../partials/copy-ip.ejs')({ server, classes: "copy-address inline" }) %>
+  </div>
+</section>
+<section class="entry">
+  <div>
+    <h2>Official Sylvarion Optimised Modpack</h2>
+    <p>
+      You can download the official modpack compiled by us if you would
+      like the recommended full and performant experience. We recommend
+      that you install this via Modrinth or PrismLauncher. Click the
+      button below to download the latest official version and import it
+      into your launcher!
+    </p>
+    <a
+      class="button"
+      href="https://www.dropbox.com/scl/fi/ytfz9pc4y2oxkdinxejte/Sylvarion-Optimised-1.0.0.mrpack?rlkey=vx38c1tr0osf9wfd39escgthy&amp;st=dvqu8cl0&amp;dl=1"
+      >Download Our Sylvarion Optimised Modpack!
+      <span aria-hidden="true">↗</span></a
+    >
+  </div>
+</section>
+<section class="entry">
+  <div>
+    <h2>Server Resource Pack</h2>
+    <p>
+      In order to see our features such as working rideable trains and
+      other vehicles, as well as our exclusive custom block experience,
+      make sure you have Resource Packs Enabled and accept it on the
+      first join! <br />- We recommend using a Fabric based client with
+      the sodium mod installed for the best performance experience.
+    </p>
+  </div>
+</section>
+<section class="entry">
+  <div>
+    <h2>Permissions &amp; Rank</h2>
+    <p>
+      For you to be able to unlock the full capabilities of a Sylvian
+      player, you must complete the Citizen Application at spawn. Upon
+      completion, you will automatically be promoted to the Citizen rank
+      which allows you to for example start your own business and buy a
+      shop, as well as other features.
+    </p>
+  </div>
+</section>
+<section class="entry">
+  <div>
+    <h2>Join our discord</h2>
+    <p>
+      If you haven&#39;t already, joining our discord server is a great
+      way to stay up-to-date with the latest features and events, as
+      well as stay connected with the rest of the community. You
+      won&#39;t be able to chat in the discord though until you complete
+      the Citizen Application, so make sure you complete that, and
+      follow the instructions within the application to get full access
+      to the Discord.
+    </p>
+    <a class="button" href="<%- server.discordUrl %>"
+      >Join Our Discord Server! <span aria-hidden="true">↗</span></a
+    >
+  </div>
+</section>

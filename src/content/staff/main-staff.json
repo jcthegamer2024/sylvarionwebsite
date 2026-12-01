@@ -1,0 +1,93 @@
+[
+  {
+    "name": "jcthegamer2024",
+    "role": "Admin",
+    "avatar": "/img/staff/jcthegamer2024.png",
+    "flag": {
+      "code": "gb",
+      "country": "United Kingdom"
+    },
+    "profile": {
+      "bio": [
+        "Hi, i'm JC! I am from the UK, specifically England. I love gaming, especially Minecraft (Evidently!). I love to be creative and design new things."
+      ],
+      "banner": "/img/staff/jcthegamer2024-banner.png",
+      "links": [
+        {
+          "label": "GitHub",
+          "icon": "github",
+          "url": "https://github.com/jcthegamer2024"
+        },
+        {
+          "label": "Modrinth",
+          "icon": "modrinth",
+          "url": "https://modrinth.com/user/jcthegamer2024"
+        }
+      ]
+    }
+  },
+  {
+    "name": "NatoriCreator",
+    "role": "Admin",
+    "avatar": "/img/staff/natoricreator.png",
+    "flag": {
+      "code": "us",
+      "country": "United States"
+    },
+    "profile": {
+      "bio": [
+        "Hi my name's Natori AKA Cherry, Im from the land of the 🍊, and I love creative projects."
+      ]
+    }
+  },
+  {
+    "name": "ItsAdamLY",
+    "role": "Admin",
+    "avatar": "/img/staff/itsadamly.png",
+    "flag": {
+      "code": "my",
+      "country": "Malaysia"
+    }
+  },
+  {
+    "name": "NaileGames",
+    "role": "Admin",
+    "avatar": "/img/staff/nailegames.png",
+    "flag": {
+      "code": "fr",
+      "country": "France"
+    }
+  },
+  {
+    "name": "WL607",
+    "role": "Admin",
+    "avatar": "/img/staff/wl607.png",
+    "flag": {
+      "code": "gb",
+      "country": "United Kingdom"
+    },
+    "profile": {
+      "bio": [
+        "Hello I’m WL. I’m also from England and I am a transport enthusiast and an admin for Sylvarion."
+      ]
+    }
+  },
+  {
+    "name": "Raven_RBX",
+    "role": "Manager",
+    "avatar": "/img/staff/raven_rbx.png",
+    "flag": {
+      "code": "gb",
+      "country": "United Kingdom"
+    }
+  },
+  {
+    "name": "__Railgun__",
+    "role": "Moderator",
+    "avatar": "/img/staff/__railgun__.png",
+    "flag": {
+      "code": "de",
+      "country": "Germany"
+    }
+  }
+]

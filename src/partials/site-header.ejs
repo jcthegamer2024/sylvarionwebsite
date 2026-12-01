@@ -1,0 +1,73 @@
+<% const current = (href) => route === href ? ' aria-current="page"' : ''; %>
+<header class="site-header">
+  <div class="shell header-inner">
+    <a class="brand" href="/"
+      ><img
+        src="/img/brand.png"
+        alt=""
+        width="36"
+        height="36"
+      />Sylvarion</a
+    >
+    <div class="header-actions">
+      <button
+        type="button"
+        class="theme-toggle"
+        aria-label="Light mode"
+        aria-pressed="false"
+        title="Toggle light mode"
+        hidden
+      >
+        <svg
+          class="sun-icon"
+          width="19"
+          height="19"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.65"
+          stroke-linecap="round"
+          aria-hidden="true"
+        >
+          <circle cx="12" cy="12" r="4" />
+          <path
+            d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42m0-14.14-1.42 1.42M6.35 17.65l-1.42 1.42"
+          />
+        </svg>
+        <svg
+          class="moon-icon"
+          width="19"
+          height="19"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.65"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <path d="M20.9 14.2A9 9 0 0 1 9.8 3.1 9 9 0 1 0 20.9 14.2Z" />
+        </svg>
+      </button>
+      <button
+        type="button"
+        class="menu-toggle"
+        aria-controls="primary-nav"
+        aria-expanded="false"
+        hidden
+      >
+        Menu <span aria-hidden="true">☰</span>
+      </button>
+      <a class="header-discord" href="<%- server.discordUrl %>"
+        >Discord <span aria-hidden="true">↗</span></a
+      >
+    </div>
+    <nav id="primary-nav" aria-label="Main navigation">
+      <a href="/"<%= current('/') %>>Home</a>
+      <a href="/start-guide/"<%= current('/start-guide/') %>>Start Guide</a>
+      <a href="/information/"<%= current('/information/') %>>Information</a>
+      <a href="/transport/"<%= current('/transport/') %>>Transport</a>
+      <a href="https://sylvarionmaps.ueia.net/">SylvMaps <span aria-hidden="true">↗</span></a>
+      <a href="/donate/"<%= current('/donate/') %>>Donate</a>
+    </nav>
+  </div>
+</header>

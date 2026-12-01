@@ -1,0 +1,36 @@
+<% const { name, avatar, role, flag, profile } = member; %>
+<li>
+  <img class="avatar" src="<%- avatar %>" width="42" height="42" alt="" loading="lazy" decoding="async" />
+  <div>
+    <strong><%- name %><% if (flag) { %><img
+      class="staff-flag"
+      src="/img/flags/<%- flag.code %>.svg"
+      width="16"
+      height="12"
+      alt="<%- flag.country %>"
+      title="<%- flag.country %>"
+      loading="lazy"
+    /><% } %></strong><span class="role" data-role="<%- role.toLowerCase() %>"><%- role %></span>
+  </div>
+  <% if (profile) { %>
+    <template data-staff-profile<% if (profile.banner) { %> data-banner="<%- profile.banner %>"<% } %>>
+      <% for (const paragraph of profile.bio) { %>
+        <p><%- paragraph %></p>
+      <% } %>
+      <% if (profile.links?.length) { %>
+        <ul class="profile-links" aria-label="Social links">
+          <% for (const { label, icon, url } of profile.links) { %>
+            <li>
+              <a href="<%- url %>">
+                <svg width="16" height="16" aria-hidden="true">
+                  <use href="/img/social-icons.svg?v=2#<%- icon %>"></use>
+                </svg>
+                <%- label %>
+              </a>
+            </li>
+          <% } %>
+        </ul>
+      <% } %>
+    </template>
+  <% } %>
+</li>

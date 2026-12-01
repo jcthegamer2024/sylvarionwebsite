@@ -1,0 +1,43 @@
+<% const renderCard = require('./staff-card.ejs'); %>
+<section class="team">
+  <h2>Meet The Main Staff Team</h2>
+  <p>
+    The Sylvarion staff, along with our talented build and development
+    team, bring the server to life! Working behind the scenes, they
+    ensure every aspect of the experience is both engaging and seamless.
+    Meet the team that makes it all possible below!
+  </p>
+  <ul class="roster">
+    <% for (const member of require('../../content/staff/main-staff.json')) { %>
+      <%= renderCard({ member }) %>
+    <% } %>
+  </ul>
+  <p>
+    Wanna see yourself here?
+    <a href="<%- server.discordUrl %>">Apply for Helper now!</a>
+  </p>
+</section>
+<section class="team">
+  <h2>Meet The Developer Team</h2>
+  <ul class="roster">
+    <% for (const member of require('../../content/staff/developers.json')) { %>
+      <%= renderCard({ member }) %>
+    <% } %>
+  </ul>
+  <p>
+    Wanna see yourself here?
+    <a href="<%- server.discordUrl %>">Apply for Dev now!</a>
+  </p>
+</section>
+<section class="team">
+  <h2>Meet The Builder Team</h2>
+  <ul class="roster">
+    <% for (const member of require('../../content/staff/builders.json')) { %>
+      <%= renderCard({ member }) %>
+    <% } %>
+  </ul>
+  <p>
+    Wanna see yourself here?
+    <a href="<%- server.discordUrl %>">Apply for Builder now!</a>
+  </p>
+</section>

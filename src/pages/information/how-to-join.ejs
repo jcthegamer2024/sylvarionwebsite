@@ -1,0 +1,12 @@
+<section class="entry">
+  <div>
+    <h2>How to join Sylvarion</h2>
+    <p>
+      You can join Sylvarion with the IP: <%- server.address %><br />Our
+      server version is <%- server.version %><br />We recommend using a Fabric based
+      client with the sodium mod installed for the best performance
+      experience!
+    </p>
+    <%= require('../../partials/copy-ip.ejs')({ server, classes: "copy-address inline" }) %>
+  </div>
+</section>
